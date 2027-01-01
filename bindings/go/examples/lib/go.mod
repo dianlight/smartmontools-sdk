@@ -11,7 +11,7 @@ require (
 )
 
 require (
-	github.com/ebitengine/purego v0.10.0 // indirect
+	github.com/ebitengine/purego v0.11.1 // indirect
 	github.com/k0kubun/pp/v3 v3.5.0 // indirect
 	github.com/lmittmann/tint v1.1.2 // indirect
 	github.com/mattn/go-colorable v0.1.14 // indirect
@@ -23,5 +23,5 @@ require (
 	github.com/samber/slog-multi v1.7.0 // indirect
 	gitlab.com/tozd/go/errors v0.10.0 // indirect
 	golang.org/x/sys v0.39.0 // indirect
-	golang.org/x/text v0.32.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
