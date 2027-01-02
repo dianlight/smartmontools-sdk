@@ -6,7 +6,7 @@ package exec
 
 // DrivedbUpstreamCommit is the upstream smartmontools commit SHA from which
 // the embedded drivedb.h was taken.
-const DrivedbUpstreamCommit = "76e88dac82ba"
+const DrivedbUpstreamCommit = "aa2002a3abe9"
 
 // DrivedbUpstreamDate is the commit date of DrivedbUpstreamCommit in RFC 3339 format.
-const DrivedbUpstreamDate = "2026-09-09T11:17:15Z"
+const DrivedbUpstreamDate = "2026-12-30T12:25:24Z"
